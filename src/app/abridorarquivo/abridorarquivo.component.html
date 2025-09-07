@@ -1,0 +1,7 @@
+<input type="text" name="filename" id="filename" [(ngModel)]="filename">
+<button (click)="showFile(filename)">Mostrar arquivo</button>
+@if(fileUrl){
+<div>
+  <iframe [src]="fileUrl" width="100%" height="600px"></iframe>
+</div>
+}
